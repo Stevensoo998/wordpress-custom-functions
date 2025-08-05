@@ -1,0 +1,26 @@
+# 🔐 Sensitive config
+config.php
+.env
+.env.local
+.env.*.local
+
+# 🧪 Test / debug files
+*.log
+*.bak
+*.tmp
+.DS_Store
+
+# 💻 IDE/editor junk
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# 🗑️ Node/npm-related (if you ever use frontend assets)
+node_modules/
+package-lock.json
+npm-debug.log
+
+# 🚫 OS/system files
+Thumbs.db
+desktop.ini
